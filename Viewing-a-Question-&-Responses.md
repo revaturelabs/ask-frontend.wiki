@@ -1,0 +1,1 @@
+_talk about the view questions component and the components it uses to populate the page_
