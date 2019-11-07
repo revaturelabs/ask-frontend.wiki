@@ -4,4 +4,6 @@
 * [Viewing a question and the responses to that question](https://github.com/revaturelabs/ask-frontend/wiki/Viewing-a-Question-&-Responses)
 * [Configuring Expert Settings](https://github.com/revaturelabs/ask-frontend/wiki/Settings-(Expert-skill-tags))
 
-Follow the link for a more detailed breakdown of the components that comprise the feature
+Follow the links for a more detailed breakdown of the components that comprise the feature
+
+[Here is a breakdown of every component and service](https://github.com/revaturelabs/ask-frontend/wiki/Front-End-Breakdown)
