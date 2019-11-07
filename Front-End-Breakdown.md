@@ -1,4 +1,5 @@
-# expert module: # (contains components used by experts)
+# expert module: #
+_(contains components used by experts)_
 * **enter-response:** When viewing a single question, this appears at the bottom of the page if an expert is logged in 
 * **self-tags:** settings panel for an expert to configure which tags apply to their profile (this feature is looking increasingly extraneous)
 * **tag creation:** Allows you to create a tag
@@ -17,7 +18,8 @@
 * **question.service.ts:** 
 * **response.service.ts:** 
 * **tags.service.ts:** 
-# static module: # (contains components used by both experts and users)
+# static module: #
+_(contains components used by both experts and users)_
 * **expert-questions:** a header followed by the _question-list_ component, shows the expert questions that are tagged to their skillset
 * **filtered-question-list:** FILL THIS OUT
 * **footer:** a normal footer
@@ -31,7 +33,8 @@
 * **response:** a single response to a question
 * **user-questions:** a header followed by the _question-list_ component, shows the user the questions that they submitted
 * **view-question:** shows a single question and all of the responses to it
-# users module: # (contains components used by users)
+# users module: #
+_(contains components used by users)_
 * **ask question:** a form for submitting a question (to Ask an Expert)
 # assets:
 * **logo.png:** the logo on the login page
