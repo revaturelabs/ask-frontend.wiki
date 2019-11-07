@@ -9,20 +9,33 @@
 * **Response.ts:** 
 * **Tag.ts:** 
 # services:
-* **auth** 
+* **auth** (folder) 
+     * **auth.guard.spec.ts:** 
      * **auth.guard.ts:** 
+     * **auth.guard.spec.ts:** 
+     * **auth.service.ts:** 
 * **question.service.ts:** 
 * **response.service.ts:** 
 * **tags.service.ts:** 
 # static module:
+* **expert-questions:** a header followed by the _question-list_ component, shows the expert questions that are tagged to their skillset
+* **filtered-question-list:** FILL THIS OUT
 * **footer:** a normal footer
+* **highlighted-response:** a special version of the response component that shows up on the page when the question asker has highlighted a response
 * **login-page:** the page that you use to log in, the first page anyone sees
-* **navbar:** a navbar
+* **navbar:** the navbar
 * **preview-question:** a preview for a question posting
 * **question:** when a question is viewed, this component goes front and center, showing the question of interest
 * **question-filter:** when viewing a questions-list, this component shows up above the list to enable filtering by tags
 * **question-list:** a list of preview-question components, showing a variety of questions (see the second to last component)
 * **response:** a single response to a question
+* **user-questions:** a header followed by the _question-list_ component, shows the user the questions that they submitted
 * **view-question:** shows a single question and all of the responses to it
 # users module:
 * **ask question:** a form for submitting a question (to Ask an Expert)
+# assets:
+* **logo.png:** the logo on the login page
+# environments:
+* **logo.png:** the logo on the login page
+# material-import:
+* **material-import.module.ts:** ALL Angular Material imports go in this file
