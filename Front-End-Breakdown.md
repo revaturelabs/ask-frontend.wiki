@@ -35,7 +35,6 @@
 * **ask question:** a form for submitting a question (to Ask an Expert)
 # assets:
 * **logo.png:** the logo on the login page
-# environments:
-* **logo.png:** the logo on the login page
+# environments
 # material-import:
 * **material-import.module.ts:** ALL Angular Material imports go in this file
