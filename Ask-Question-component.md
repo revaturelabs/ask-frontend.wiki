@@ -1,5 +1,3 @@
-_describe the ask-question component_
-
 The ask-question component is a form submission page where user can submit a question with title, tag, question, optional image upload. It uses angular material forms, chips with autocomplete, and snackbar.
 
 The customization on chips are:
