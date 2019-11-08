@@ -7,3 +7,4 @@ _In this project there are several components just related to posted questions, 
 * _view-question : a full view of a question and associated responses_
 * _question : the component that represents the question itself in the view-question component_
 *_ask-question: where user submits a question
+*_ask-question: component where user submits a question
