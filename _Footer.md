@@ -6,3 +6,4 @@ _In this project there are several components just related to posted questions, 
 * _preview-question : a limited preview that links to view-question_
 * _view-question : a full view of a question and associated responses_
 * _question : the component that represents the question itself in the view-question component_
+*_ask-question: where user submits a question
