@@ -6,6 +6,7 @@ The customization on chips are:
 
 Through out the form, form validations are implemented by using angular material snackbar. Snackbar is used instead of alerts(alert()) because alert could potentially block javascript/typescript thread, the browser, and user interaction. Snackbar does not interrupt anything and it automatically dismisses after specified duration.
 
+`md-editor` is used for the input field. This allows for the use of Markdown within the writing of the question, including syntax highlight and emphasis styling. An optional preview pane is available, enabled by default.
 
 The form is cleared after successful submission for user's convenience to add multiple question at a time.
 

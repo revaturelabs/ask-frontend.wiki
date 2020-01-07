@@ -3,7 +3,9 @@
 
 Login as an expert (user 3 or user 4) and greeted with the list of questions.
 
-app-navbar - router-outlet - app-footer
+app-navbar
+router-outlet
+app-footer
 
 All Questions
 

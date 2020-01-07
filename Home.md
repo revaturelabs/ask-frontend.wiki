@@ -22,15 +22,6 @@ Follow the links for a more detailed breakdown of the components that comprise t
 ### [Services](services/services)
 * [Authentication](services/auth)
 
-### [Models](models/models)
-* [Account](models/account)
-* [Image](models/image)
-* [Question](model/question)
-* [Response](model/response)
-* [Tag](model/tag)
-* [User](model/user)
-* [Markdown](model/markdown)
-
 ### [Static](static/static)
 * [Expert Questions](static/expert-questions)
 * [Filtered Question List](static/filtered-question-list)
@@ -48,3 +39,12 @@ Follow the links for a more detailed breakdown of the components that comprise t
 
 ### [Users](users/users)
 * [Ask Question](users/ask-question)
+
+### [Models](models/models)
+* [Account](models/account)
+* [Image](models/image)
+* [Question](model/question)
+* [Response](model/response)
+* [Tag](model/tag)
+* [User](model/user)
+* [Markdown](model/markdown)
