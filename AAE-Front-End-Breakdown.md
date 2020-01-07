@@ -1,3 +1,26 @@
+## Application Routes
+
+**path**: ''<br/>
+**component**: LoginPageComponent
+
+**path**: 'ask'<br/>
+**component**: AskQuestionComponent
+  
+**path**: 'view-question'<br/>
+**component**: ViewQuestionComponent
+
+**path**: 'settings'<br/>
+**component**: SettingsComponent
+
+**path**: 'questions'<br/>
+**component**: FilteredQuestionListComponent
+
+**path**: 'expert-questions'<br/>
+**component**: ExpertQuestionsComponent
+
+**path**: 'user-questions'<br/>
+**component**: UserQuestionsComponent
+
 # expert module: #
 _(contains components used by experts)_
 * **enter-response:** When viewing a single question, this appears at the bottom of the page if an expert is logged in 

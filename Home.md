@@ -4,6 +4,8 @@
 
 ## Here are the key components in the Ask an Expert front end:
 * [Login Page](Login-Page)
+* [Associate Login](Associate-page)
+* [Expert Login](Expert-page)
 * [Displaying a list of questions (used whenever a list of questions is displayed)](Question-List-component)
 * [Asking(or posting) a new Question](Ask-Question-component)
 * [Viewing a question and the responses to that question](Expert-Response)
