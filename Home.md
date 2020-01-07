@@ -1,7 +1,12 @@
+# Ask an Expert Front End
+
+[Breakdown](AAE-Front-End-Breakdown)
+
 ## Here are the key components in the Ask an Expert front end:
-* [Displaying a list of questions (used whenever a list of questions is displayed)](Displaying-The-List-of-Questions)
-* [Asking(or posting) a new Question](Posting-a-Question)
-* [Viewing a question and the responses to that question](Viewing-a-Question-Responses)
+* [Login Page](Login-Page)
+* [Displaying a list of questions (used whenever a list of questions is displayed)](Question-List-component)
+* [Asking(or posting) a new Question](Ask-Question-component)
+* [Viewing a question and the responses to that question](Expert-Response)
 * [Configuring Expert Settings](Settings-Expert-skill-tags)
 
 Follow the links for a more detailed breakdown of the components that comprise the feature
