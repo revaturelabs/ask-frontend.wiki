@@ -1,3 +1,5 @@
+This component allows experts to choose their tags on the settings page.
+
 ## HTML
 
 Display all skills with checkmarks so to allow the Expert to choose which skill sets will appear for answering.
