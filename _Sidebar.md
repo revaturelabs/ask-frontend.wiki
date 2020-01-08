@@ -5,7 +5,7 @@
 ### [Associate Login](Associate-page)
 * [Ask Question](Ask-Question-component)
 * [All Questions](Question-List-component)
-* [Your Questions]()
+* [Your Questions](User-questions)
 * [Logout](Login-Page)
 
 ### [Expert Login](Expert-page)
