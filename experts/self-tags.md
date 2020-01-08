@@ -14,7 +14,7 @@ Save button calls `onSubmit()` function.
 `currentExpert`: any
 
 ### Constructor
-`tagService`: [SagService](services/services)<br/>
+`tagService`: [TagService](services/services)<br/>
 `authService`: [AuthService](services/auth)<br/>
 `snackBar`: [MatSnackBar](angular)
 
