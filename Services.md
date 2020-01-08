@@ -42,9 +42,58 @@
 **Methods**
 - `constructor`
 - - dependency injection (parameter): `private http: HttpClient`
-- `getResponses
+- `getResponses`
+- - no parameters
+- - return: `Observable<Response[]>`
+- - GET request
+- `getResponseById`
+- - parameter: `responseId`
+- - return: `Observable<Response>`
+- - GET request
+- `saveResponse`
+- - parameter: `response`
+- - return: `Observable<Response>`
+- - POST request
+- `updateResponse`
+- - parameter: `response`
+- - return: `Observable<Response>`
+- - PUT request
+- `removeResponse`
+- - parameter: `response`
+- - return: `Observable<Response>`
+- - DELETE request
 
 ### TagsService
+**Fields**
+
+**Methods**
+- `constructor`
+- - dependency injection (parameter): `private http: HttpClient`
+- `getTags`
+- - no parameters
+- - return: `Observable<Tag[]>`
+- - GET request
+- `saveExpertTags`
+- - parameters: `tags`, `expertId`
+- - return: `Observable`
+- - PUT request
+- `getExpertTags`
+- - parameter: `expertId`
+- - return: `Observable`
+- - GET request
 
 ### AuthService
+**Fields**
+- loggedIn: boolean
+- account: Account
 
+**Methods**
+- `constructor`
+- - dependency injection (parameter): `private router: Router`
+- `isLoggedIn`
+- - no parameters
+- - return: `boolean`
+- `userLogin`
+- - parameter: `account`
+- `userLogOut`
+- - no parameters
