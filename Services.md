@@ -2,7 +2,7 @@
 **Fields**
 - `questionId`
 
-**Methods**
+**Functions**
 - `constructor`
 - - dependency injection (parameter): `private http: HttpClient`
 - `getQuestions`
@@ -40,7 +40,7 @@
 ### ResponseService
 **Fields**
 
-**Methods**
+**Functions**
 - `constructor`
 - - dependency injection (parameter): `private http: HttpClient`
 - `getResponses`
@@ -67,7 +67,7 @@
 ### TagsService
 **Fields**
 
-**Methods**
+**Functions**
 - `constructor`
 - - dependency injection (parameter): `private http: HttpClient`
 - `getTags`
@@ -88,7 +88,7 @@
 - loggedIn: boolean
 - account: Account
 
-**Methods**
+**Functions**
 - `constructor`
 - - dependency injection (parameter): `private router: Router`
 - `isLoggedIn`
