@@ -33,7 +33,7 @@
 * [Highlighted Response](static/highlighted-response)
 * [Login Page](static/login-page)
 * [Navbar](static/navbar)
-* [Preview Question](static/preview-question)
+* [Preview Question](Preview-Question)
 * [Question](static/question)
 * [Question Filter](static/question-filter)
 * [Question List](static/question-list)
