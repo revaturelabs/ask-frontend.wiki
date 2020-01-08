@@ -10,7 +10,7 @@
 
 ### [Expert Login](Expert-page)
 * [All Questions](Question-List-component)
-* [Assigned Questions]()
+* [Assigned Questions](Expert-Questions)
   * [Expert Response](Expert-Response)
 * [Settings](Settings-Expert-skill-tags)
 * [Logout](Login-Page)
