@@ -27,7 +27,7 @@
 * [Authentication](services/auth)
 
 ### [Static](static/static)
-* [Expert Questions](static/expert-questions)
+* [Expert Questions](Expert-Questions)
 * [Filtered Question List](static/filtered-question-list)
 * [Footer](static/footer)
 * [Highlighted Response](static/highlighted-response)
