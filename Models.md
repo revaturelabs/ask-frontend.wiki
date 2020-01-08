@@ -3,30 +3,30 @@ The models folder in the Angular application represents the classes we used to r
 The models included are set up as follows:
 
 ### User
-id: number
-username: string
-isExpert: boolean
-expertTags: Tag[]
-questions: Question[]
-responses: Response[]
+- id: number
+- username: string
+- isExpert: boolean
+- expertTags: Tag[]
+- questions: Question[]
+- responses: Response[]
 
 ### Question
-id: number
-username: string
-tags?: string[]
-userId: number
-user?: User
-head: string
-body: string
-creationDate: string
-associatedTags: Tag[]
-responses: Response[]
-highlightedResponseId: Response
-images: Image[]
+- id: number
+- username: string
+- tags?: string[]
+- userId: number
+- user?: User
+- head: string
+- body: string
+- creationDate: string
+- associatedTags: Tag[]
+- responses: Response[]
+- highlightedResponseId: Response
+- images: Image[]
 
 ### Response
-user: any
-id: number
+- user: any
+- id: number
 responderId: number
 questionId: number
 body: string
