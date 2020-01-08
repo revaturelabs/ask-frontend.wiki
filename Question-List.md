@@ -5,3 +5,17 @@ It is populated by questions in a preview format, which only displays contextual
 This page also features pagination in the form of a "Load More Questions" button. The page initially loads 20 questions, and loads 20 more questions per page.
 
 In summation, the question-list component is the parent component to the preview-question component.
+
+## HTML
+
+## TS
+
+### @Output()
+
+### @Input()
+
+### Variables
+
+### Constructor
+
+### Functions
